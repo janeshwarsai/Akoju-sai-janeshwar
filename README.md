@@ -1,0 +1,2 @@
+# Akoju-sai-janeshwar
+•Flexiblehardworkerreadytolearnandcontributetoteamsuccess. Recentgraduatewithexcellentresearch,technical,andproblem-solvingskills. Detail-orientedandabletolearnnewconceptsquickly
